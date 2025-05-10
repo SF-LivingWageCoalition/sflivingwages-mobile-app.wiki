@@ -1,4 +1,4 @@
-![San Francisco Living Wage Coalition Logo](/images/SFLWC-logo.png)
+![San Francisco Living Wage Coalition Logo](images/SFLWC-logo.png)
 
 # Welcome to the SF Living Wage Mobile App Wiki
 
