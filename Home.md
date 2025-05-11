@@ -16,17 +16,16 @@ The app is dsitributed for both Android and iOS
 
 ## Tech Stack
 
-- Back End:
+| Front End |      |     |
+| --------- | ---- | --- |
+| TypeScript       | [website](https://www.typescriptlang.org/) | [docs](https://www.typescriptlang.org/docs/) |
+| React Native     | [website](https://reactnative.dev/)        | [docs](https://reactnative.dev/docs/getting-started) |
+| React Hooks      | [website](https://react.dev/)              | [docs](https://react.dev/reference/react/hooks) |
+| React Navigation | [website](https://reactnavigation.org/)    | [docs](https://reactnavigation.org/docs/getting-started) |
 
-    - Node
-    - Express
-    - MySQL
-    - Knexjs
-    - npm
-
-- Front End:
-
-    - Typescript
-    - React Native
-    - React Hooks
-    - Navigation
+| Back End |     |     |
+| -------- | --- | --- |
+| Node     | [website](https://nodejs.org/en)  | [docs](https://nodejs.org/docs/latest/api/) |
+| Express  | [website](https://expressjs.com/) | [docs](https://expressjs.com/en/starter/installing.html) |
+| MySQL    | [website](https://www.mysql.com/) | [docs](https://dev.mysql.com/doc/) |
+| Knexjs   | [website](https://knexjs.org/)    | [docs](https://knexjs.org/guide/) |
