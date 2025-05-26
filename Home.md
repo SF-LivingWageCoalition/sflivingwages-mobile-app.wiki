@@ -29,3 +29,17 @@ The app is dsitributed for both Android and iOS
 | Express  | [website](https://expressjs.com/) | [docs](https://expressjs.com/en/starter/installing.html) |
 | MySQL    | [website](https://www.mysql.com/) | [docs](https://dev.mysql.com/doc/) |
 | Knexjs   | [website](https://knexjs.org/)    | [docs](https://knexjs.org/guide/) |
+
+## Views
+
+- Home - Main page of the app
+    - Tweets    - Feed of tweets from the SFLivingWage X.com account (https://x.com/SFLivingWage)
+    - News      - Feed of articles (replicated from website)
+    - Events    - Events calendar (replicated from website)
+    - Media     - Feed of videos from the SFLivingWage YouTube channel (https://www.youtube.com/@sflivingwage)
+
+- Campaigns - Articles on various campaigns by SFLivingWage (replicated from website)
+
+- Auction - Items available to purchase or bid on (replicated from website)
+
+- Assist - Form to submit for assistance on rights issues
