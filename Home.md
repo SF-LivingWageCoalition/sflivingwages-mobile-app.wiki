@@ -30,6 +30,11 @@ The app is dsitributed for both Android and iOS
 | MySQL    | [website](https://www.mysql.com/) | [docs](https://dev.mysql.com/doc/) |
 | Knexjs   | [website](https://knexjs.org/)    | [docs](https://knexjs.org/guide/) |
 
+| Dev Tool |     |     |
+| -------- | --- | --- |
+| Expo     | [website](https://expo.dev/)  | [docs](https://docs.expo.dev/) |
+| VS Code  | [website](https://code.visualstudio.com/) | [docs](https://code.visualstudio.com/docs) |
+
 ## Views
 
 - Home - Main page of the app
