@@ -72,4 +72,18 @@ See the links below for instruction:
 
 ## Troubleshooting
 
+### Emulator doesn't launch
+
 If the emulator doesn't launch after starting expo you can try manually launching it, then start expo again. It may take a few moments to spin up the virtual device (especially the first time) so be patient.
+
+### Cannot reload app
+
+If you cannot reload the app (i.e. changes you make are not reflected) you can manually reload within the device/emualtor or via Terminal. This situation may occur when switching branches.
+
+*Related Error Message: 'No apps connected. Sending "reload" to all React Native apps failed. Make sure your app is running in the simulator or on a phone connected via USB.'*
+
+Manually reload using these methods:
+
+- In-app menu: Open the developer menu in your app (usually by shaking the device or using a keyboard shortcut like Ctrl+M on Android or Ctrl+Cmd+Z on iOS) and select "Reload JS" or "Refresh".
+
+- Terminal: Try running adb reverse tcp:8081 tcp:8081 for Android or ensuring the correct development server URL is set in your app's settings if using a physical device.
