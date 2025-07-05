@@ -34,15 +34,21 @@ Using [GitHub CLI](https://cli.github.com/):
 
 ### Step 3: Install dependencies
 
-Download and install [NodeJS and NPM](https://nodejs.org/en/download)
+<strike>Download and install [NodeJS and NPM](https://nodejs.org/en/download)</strike>
 
-Using your system or IDE terminal, open the project directory and install the dependencies via [NPM](https://www.npmjs.com/):
+Download and install [NodeJS](https://nodejs.org/en/download)
 
-    npm install
+<strike>Using your system or IDE terminal, open the project directory and install the dependencies via [NPM](https://www.npmjs.com/):</strike>
+
+<strike>    npm install</strike>
 
 Install [Yarn](https://yarnpkg.com/)
 
     npm install -g yarn
+
+Install dependencies via Yarn:
+
+    yarn
 
 *Note: Resolving Windows error 'yarn : File C:\Users\\{myUserName}\AppData\Roaming\npm\yarn.ps1 cannot be loaded because running scripts is disabled on this system.'*
 
