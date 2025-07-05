@@ -74,6 +74,10 @@ See the links below for instruction:
 
 ### Step 6: Launch Expo
 
+    yarn start
+
+or
+
     npx expo start
 
 ## Troubleshooting
