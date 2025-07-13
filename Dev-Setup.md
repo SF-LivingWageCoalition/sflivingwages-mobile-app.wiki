@@ -86,6 +86,10 @@ or
 
 If the emulator doesn't launch after starting expo you can try manually launching it, then start expo again. It may take a few moments to spin up the virtual device (especially the first time) so be patient.
 
+### App stuck on loading (spinning circle)
+
+You might have multiple instances of the Expo Go app open within the emulator.
+
 ### Cannot reload app
 
 If you cannot reload the app (i.e. changes you make are not reflected) you can manually reload within the device/emualtor or via Terminal. This situation may occur when switching branches.
