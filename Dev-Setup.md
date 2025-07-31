@@ -86,7 +86,9 @@ or
 
 ### Squiggles everywhere, project doesn't recognize react, types, etc.
 
-Close and restart your IDE.
+This can happen after running the yarn command. Close and restart your IDE.
+
+If this doesn't work, delete the 'node_modules' folder and yarn.lock file, run the yarn command again, and restart the IDE.
 
 ### Emulator doesn't launch
 
