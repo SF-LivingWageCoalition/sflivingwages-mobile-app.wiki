@@ -50,6 +50,8 @@ Install dependencies via Yarn:
 
     yarn
 
+Once yarn finishes installing the packages you may need to restart your IDE.
+
 *Note: Resolving Windows error 'yarn : File C:\Users\\{myUserName}\AppData\Roaming\npm\yarn.ps1 cannot be loaded because running scripts is disabled on this system.'*
 
 *You must modify the Powershell execution policy to allow scripts to run. Run Powershell as Administrator and enter the command below:*
@@ -81,6 +83,10 @@ or
     npx expo start
 
 ## Troubleshooting
+
+### Squiggles everywhere, project doesn't recognize react, types, etc.
+
+Close and restart your IDE.
 
 ### Emulator doesn't launch
 
