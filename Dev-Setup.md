@@ -34,19 +34,13 @@ Using [GitHub CLI](https://cli.github.com/):
 
 ### Step 3: Install dependencies
 
-<strike>Download and install [NodeJS and NPM](https://nodejs.org/en/download)</strike>
+Download and install [NodeJS](https://nodejs.org/en/download) (which includes NPM)
 
-Download and install [NodeJS](https://nodejs.org/en/download)
-
-<strike>Using your system or IDE terminal, open the project directory and install the dependencies via [NPM](https://www.npmjs.com/):</strike>
-
-<strike>    npm install</strike>
-
-Install [Yarn](https://yarnpkg.com/)
+Install [Yarn](https://yarnpkg.com/) globally using your system or IDE terminal with the command:
 
     npm install -g yarn
 
-Install dependencies via Yarn:
+Open the project directory and install the project dependencies via Yarn with the command:
 
     yarn
 
@@ -83,6 +77,18 @@ or
     npx expo start
 
 ## Troubleshooting
+
+### Code EACESS on Mac (when installing Yarn, etc)
+
+You may get this error if you do not have Administrator permissions on your machine.
+
+Switch to an admin user or give your current user the proper permissions.
+
+Otherwise run the following command to switch to the root user:
+
+    sudo -i
+
+Now try your command again.
 
 ### Squiggles everywhere, project doesn't recognize react, types, etc.
 
