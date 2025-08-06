@@ -53,7 +53,7 @@ Database Comment: "WordPress Database (dev.livingwage-sf.org)"
 *Important:* Before uploading the files to the dev server, download the wp-config.php file from the live site (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)), add it to the unzipped wordpress folder, and change the MySQL settings to that from Step 4. Use the same table prefix ('t5bdjw_') as the live site.  
 <strike>*Important:* Find and rename wp-config-sample.php to wp-config.php, then edit the file (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)) and add the database information (including the $table_prefix). You should also include any modifications that were made to this file on the live site. Access the live site files using SFTP or via the File Manage plugin on the site admin screen.</strike>
 
-7. Install the [UpdraftPlus](https://wordpress.org/plugins/updraftplus/) plugin *(Done once)*
+7. Install the [UpdraftPlus](https://wordpress.org/plugins/updraftplus/) plugin on the dev site *(Done once)*
 
 8. Clone the live site to the dev server:  
 From the livingwage-sf.org admin panel select UpdraftPlus > Backup/Restore (https://www.livingwage-sf.org/wp-admin/options-general.php?page=updraftplus)  
