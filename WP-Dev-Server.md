@@ -18,6 +18,12 @@ Direct file (SFTP) access:
 user: livingwagesf_dev  
 pass: 8HlUEs%3?m
 
+MySQL database access:  
+hostname: mysql.dev.livingwage-sf.org  
+database: dev_livingwagesf_org  
+user: livingwagesf_dev  
+pass: 8HlUEs%3?m
+
 Connect to the database from the command line with:  
 mysql -u livingwagesf_dev -p -h mysql.dev.livingwage-sf.org dev_livingwagesf_org  
 You can also go to http://mysql.dev.livingwage-sf.org/ to manage your MySQL database from the web.
@@ -27,8 +33,9 @@ You can also go to http://mysql.dev.livingwage-sf.org/ to manage your MySQL data
 How to setup and update the dev server to reflect changes made on the live site:
 
 1. [Create the SFTP user](https://help.dreamhost.com/hc/en-us/articles/216385837-Creating-a-user-with-Shell-SSH-access) : livingwagesf_dev *(Done once)*
-2. [Create the subdomain](https://help.dreamhost.com/hc/en-us/articles/215457827-Adding-a-subdomain) : dev.livingwage-sf.org (accessible by user livingwagesf_dev) *(Done once)*
-3. Create the hostname : mysql.dev.livingwage-sf.org *(Done once)*
+2. [Create the subdomain](https://help.dreamhost.com/hc/en-us/articles/215457827-Adding-a-subdomain) : dev.livingwage-sf.org (accessible by user livingwagesf_dev) *(Done once)*  
+The Secure Certificate (HTTPS) should be applied automatically, otherwise create one using the "Let's Encrypt" option.
+3. Create the database hostname : mysql.dev.livingwage-sf.org *(Done once)*
 4. [Create the MySQL database](https://help.dreamhost.com/hc/en-us/articles/221691727-Creating-a-MySQL-database) : dev_livingwagesf_org *(Done once)*  
 Database Name: dev_livingwagesf_org  
 Hostname: mysql.dev.livingwage-sf.org  
