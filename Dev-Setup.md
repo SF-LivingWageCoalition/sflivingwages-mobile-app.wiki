@@ -46,14 +46,6 @@ Open the project directory and install the project dependencies via Yarn with th
 
 Once yarn finishes installing the packages you may need to restart your IDE.
 
-*Note: Resolving Windows error 'yarn : File C:\Users\\{myUserName}\AppData\Roaming\npm\yarn.ps1 cannot be loaded because running scripts is disabled on this system.'*
-
-*You must modify the Powershell execution policy to allow scripts to run. Run Powershell as Administrator and enter the command below:*
-
-    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
-
-*For more details see [this post](https://stackoverflow.com/questions/41117421/ps1-cannot-be-loaded-because-running-scripts-is-disabled-on-this-system)*
-
 ### Step 4: Download and install an emulator / simulator
 [Android Studio](https://developer.android.com/studio) (Windows / Mac / Linux / Chrome)
 
@@ -76,13 +68,21 @@ or
 
     npx expo start
 
+It may take some time for the emulator to load, install the Expo App, and bundle the app before it fully launches.
+
 ## Troubleshooting
+
+### Resolving Windows error 'yarn : File C:\Users\\{myUserName}\AppData\Roaming\npm\yarn.ps1 cannot be loaded because running scripts is disabled on this system.'
+
+*You must modify the Powershell execution policy to allow scripts to run. Run Powershell as Administrator and enter the command below:*
+
+    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+
+*For more details see [this post](https://stackoverflow.com/questions/41117421/ps1-cannot-be-loaded-because-running-scripts-is-disabled-on-this-system)*
 
 ### Code EACESS on Mac (when installing Yarn, etc)
 
-You may get this error if you do not have Administrator permissions on your machine.
-
-Switch to an admin user or give your current user the proper permissions.
+You may get this error if you do not have Administrator permissions on your machine. Switch to an admin user or give your current user the proper permissions.
 
 Otherwise run the following command to switch to the root user:
 
