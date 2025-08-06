@@ -1,0 +1,40 @@
+# WP Dev Server
+
+**This wiki is a work in progress. Ignore everything for now!**
+
+In order to test features that interact with the website we have setup a development-only clone of livingwage-sf.org.
+
+The development server is located on a subdomain: [dev.livingwage-sf.org](dev.livingwage-sf.org)
+
+This site should be used as a "playground" to develop features, test new plugins and configurations, implement PHP code, and so on.
+
+**WARNING: Do not push changes from this dev server to the actual website!**
+
+## Server Access
+
+Assuming the dev server is up-to-date, you can login (using your credentials from the live website) at [dev.livingwage-sf.org/wp-admin](dev.livingwage-sf.org/wp-admin)
+
+Direct file (SFTP) access:  
+user: livingwagesf_dev  
+pass: 8HlUEs%3?m
+
+Connect to the database from the command line with:  
+mysql -u livingwagesf_dev -p -h mysql.dev.livingwage-sf.org dev_livingwagesf_org  
+You can also go to http://mysql.dev.livingwage-sf.org/ to manage your MySQL database from the web.
+
+## Server Setup Instructions
+
+How to setup and update the dev server to reflect changes made on the live site:
+
+1. [Create the SFTP user](https://help.dreamhost.com/hc/en-us/articles/216385837-Creating-a-user-with-Shell-SSH-access) : livingwagesf_dev *(Done once)*
+2. [Create the subdomain](https://help.dreamhost.com/hc/en-us/articles/215457827-Adding-a-subdomain) : dev.livingwage-sf.org (accessible by user livingwagesf_dev) *(Done once)*
+3. Create the hostname : mysql.dev.livingwage-sf.org *(Done once)*
+4. [Create the MySQL database](https://help.dreamhost.com/hc/en-us/articles/221691727-Creating-a-MySQL-database) : dev_livingwagesf_org *(Done once)*  
+Database Name: dev_livingwagesf_org  
+Hostname: mysql.dev.livingwage-sf.org  
+Username: livingwagesf_dev  
+Password: 8HlUEs%3?m  
+Database Comment: "WordPress Database (dev.livingwage-sf.org)"
+5. [Download WordPress](https://wordpress.org/download/) *(Done once)*
+6. [Install WordPress](https://developer.wordpress.org/advanced-administration/before-install/howto-install/) *(Done once)*  
+*Important:* Find and rename wp-config-sample.php to wp-config.php, then edit the file (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)) and add the database information (including the $table_prefix). You should also include any modifications that were made to this file on the live site. Access the live site files using SFTP or via the File Manage plugin on the site admin screen.
