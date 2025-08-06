@@ -1,4 +1,4 @@
-# WP Dev Server
+## About WP Dev Server
 
 **This wiki is a work in progress. Ignore everything for now!**
 
