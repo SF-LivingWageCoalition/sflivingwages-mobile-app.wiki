@@ -26,7 +26,8 @@ pass: 8HlUEs%3?m
 
 Connect to the database from the command line with:  
 mysql -u livingwagesf_dev -p -h mysql.dev.livingwage-sf.org dev_livingwagesf_org  
-You can also go to http://mysql.dev.livingwage-sf.org/ to manage your MySQL database from the web.
+<strike>You can also go to http://mysql.dev.livingwage-sf.org/ to manage the MySQL database from the web.</strike>  
+You an also use PHPMyAdmin to manage the MySQL database from the web: https://west1-phpmyadmin.dreamhost.com/signon.php?pma_servername=jammer.pdx1-mysql-a7-3b.dreamhost.com
 
 ## Server Setup Instructions
 
