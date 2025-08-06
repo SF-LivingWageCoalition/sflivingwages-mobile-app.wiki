@@ -33,15 +33,21 @@ You can also go to http://mysql.dev.livingwage-sf.org/ to manage your MySQL data
 How to setup and update the dev server to reflect changes made on the live site:
 
 1. [Create the SFTP user](https://help.dreamhost.com/hc/en-us/articles/216385837-Creating-a-user-with-Shell-SSH-access) : livingwagesf_dev *(Done once)*
+
 2. [Create the subdomain](https://help.dreamhost.com/hc/en-us/articles/215457827-Adding-a-subdomain) : dev.livingwage-sf.org (accessible by user livingwagesf_dev) *(Done once)*  
 The Secure Certificate (HTTPS) should be applied automatically, otherwise create one using the "Let's Encrypt" option.
+
 3. Create the database hostname : mysql.dev.livingwage-sf.org *(Done once)*
+
 4. [Create the MySQL database](https://help.dreamhost.com/hc/en-us/articles/221691727-Creating-a-MySQL-database) : dev_livingwagesf_org *(Done once)*  
 Database Name: dev_livingwagesf_org  
 Hostname: mysql.dev.livingwage-sf.org  
 Username: livingwagesf_dev  
 Password: 8HlUEs%3?m  
 Database Comment: "WordPress Database (dev.livingwage-sf.org)"
+
 5. [Download WordPress](https://wordpress.org/download/) *(Done once)*
+
 6. [Install WordPress](https://developer.wordpress.org/advanced-administration/before-install/howto-install/) *(Done once)*  
-*Important:* Find and rename wp-config-sample.php to wp-config.php, then edit the file (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)) and add the database information (including the $table_prefix). You should also include any modifications that were made to this file on the live site. Access the live site files using SFTP or via the File Manage plugin on the site admin screen.
+*Important:* Download the wp-config.php file from the live site (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)), add it to the unzipped wordpress folder, and change the MySQL settings using the information from step 4.  
+<strike>*Important:* Find and rename wp-config-sample.php to wp-config.php, then edit the file (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)) and add the database information (including the $table_prefix). You should also include any modifications that were made to this file on the live site. Access the live site files using SFTP or via the File Manage plugin on the site admin screen.</strike>  
