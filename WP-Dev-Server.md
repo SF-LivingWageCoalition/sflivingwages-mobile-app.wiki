@@ -31,32 +31,63 @@ You an also use PHPMyAdmin to manage the MySQL database from the web: https://we
 
 ## Server Setup Instructions
 
-How to setup and update the dev server to reflect changes made on the live site:
+### How to setup and update the dev server to reflect changes made on the live site:
+
+Before starting: In order to create a new dev server you will need access to the DreamHost admin panel. To clone the site you will need the credentials for the Google account which holds the backup files, which Karl can provide.
 
 1. [Create the SFTP user](https://help.dreamhost.com/hc/en-us/articles/216385837-Creating-a-user-with-Shell-SSH-access) : livingwagesf_dev *(Done once)*
 
-2. [Create the subdomain](https://help.dreamhost.com/hc/en-us/articles/215457827-Adding-a-subdomain) : dev.livingwage-sf.org (accessible by user livingwagesf_dev) *(Done once)*  
-The Secure Certificate (HTTPS) should be applied automatically, otherwise create one using the "Let's Encrypt" option.
+2. [Create the subdomain](https://help.dreamhost.com/hc/en-us/articles/215457827-Adding-a-subdomain) : dev.livingwage-sf.org (accessible by user livingwagesf_dev) *(Done once)*
+
+    The Secure Certificate (HTTPS) should be applied automatically, otherwise create one using the "Let's Encrypt" option.
 
 3. Create the database hostname : mysql.dev.livingwage-sf.org *(Done once)*
 
-4. [Create the MySQL database](https://help.dreamhost.com/hc/en-us/articles/221691727-Creating-a-MySQL-database) : dev_livingwagesf_org *(Done once)*  
-Database Name: dev_livingwagesf_org  
-Hostname: mysql.dev.livingwage-sf.org  
-Username: livingwagesf_dev  
-Password: 8HlUEs%3?m  
-Database Comment: "WordPress Database (dev.livingwage-sf.org)"
+4. [Create the MySQL database](https://help.dreamhost.com/hc/en-us/articles/221691727-Creating-a-MySQL-database) : dev_livingwagesf_org *(Done once)*
+
+    Database Name: dev_livingwagesf_org  
+    Hostname: mysql.dev.livingwage-sf.org  
+    Username: livingwagesf_dev  
+    Password: 8HlUEs%3?m  
+    Database Comment: "WordPress Database (dev.livingwage-sf.org)"
 
 5. [Download WordPress](https://wordpress.org/download/) *(Done once)*
 
-6. [Install WordPress](https://developer.wordpress.org/advanced-administration/before-install/howto-install/) *(Done once)*  
-*Important:* Before uploading the files to the dev server, download the wp-config.php file from the live site (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)), add it to the unzipped wordpress folder, and change the MySQL settings to that from Step 4. Use the same table prefix ('t5bdjw_') as the live site.  
-<strike>*Important:* Find and rename wp-config-sample.php to wp-config.php, then edit the file (see [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)) and add the database information (including the $table_prefix). You should also include any modifications that were made to this file on the live site. Access the live site files using SFTP or via the File Manage plugin on the site admin screen.</strike>  
-Connect to the dev server via SFTP and navigate to the dev.livingwage-sf.org folder to upload the files inside the unzipped wordpress folder (do not upload the folder, just the files inside).
+6. [Install WordPress](https://developer.wordpress.org/advanced-administration/before-install/howto-install/) *(Done once)*
 
-7. Install the [UpdraftPlus](https://wordpress.org/plugins/updraftplus/) plugin on the dev site *(Done once)*
+    *Important:* [Editing wp-config.php](https://developer.wordpress.org/advanced-administration/wordpress/wp-config/)  
+    Before uploading the files to the dev server, download the wp-config.php file from the live site, add it to the unzipped wordpress folder, and change the MySQL settings to that from Step 4. Use the same table prefix ('t5bdjw_') as the live site.
+    
+    Alternatively you can view the wp-config.php file on the live site within 'File Manager', follow the WP install instructions (Step 3: Find and rename wp-config-sample.php), and enter the information manually.
 
-8. Clone the live site to the dev server:  
-From the livingwage-sf.org admin panel select UpdraftPlus > Backup/Restore (https://www.livingwage-sf.org/wp-admin/options-general.php?page=updraftplus)  
-In the 'Existing backups' section, under the column 'Backup data (click to download)', download each piece of the latest backup.  
-From the dev.livingwage-sf.org admin panel select UpdraftPlus > Backup/Restore. In the 'Existing backups' section, next to 'More tasks:', select 'Upload backup files', then drag and drop the backup files or use the 'Select Files' button to find them on your machine.
+    Once the files are ready, connect to the dev server via SFTP and navigate to the dev.livingwage-sf.org folder to upload the files inside the unzipped wordpress folder (do not upload the folder, just the files inside).
+
+    Next, visit the website at [https://dev.livingwage-sf.org](https://dev.livingwage-sf.org) and go through the initial setup:
+
+    Select English as the language.
+
+    Name the site 'SFLWC Dev Site', enter a username, password, and your email address. It is ok to use a weak password for now. Make sure to save this info so you can login.
+
+    Check the box for 'Discourage search engines from indexing this site'.
+
+    Lastly, click the 'Install WordPress' button.
+    
+    Now you can login at [https://dev.livingwage-sf.org/wp-admin](https://dev.livingwage-sf.org/wp-admin) and proceed to clone the live site.
+
+7. Install and Activate the [UpdraftPlus](https://wordpress.org/plugins/updraftplus/) plugin on the dev site *(Done once)*
+
+8. Clone the live site to the dev server:
+
+    Go to UpdraftPlus > Settings, select Google Drive, then click the 'Sign in with Google' button.
+
+    Ask Karl to provide the credentials for the account that contains the backup.
+
+8. Clone the live site to the dev server:
+
+    From the livingwage-sf.org admin panel select UpdraftPlus > Backup/Restore (https://www.livingwage-sf.org/wp-admin/options-general.php?page=updraftplus)
+
+    In the 'Existing backups' section, under the column 'Backup data (click to download)', download each piece of the latest backup.
+
+    The files willbe moved to the web server after which you can select 'Download to your computer' on each file and save it. Once you have downloaded a file you can select 'Delete from web server'.
+
+    From the dev.livingwage-sf.org admin panel select UpdraftPlus > Backup/Restore. In the 'Existing backups' section, next to 'More tasks:', select 'Upload backup files', then drag and drop the backup files or use the 'Select Files' button to find them on your machine.
