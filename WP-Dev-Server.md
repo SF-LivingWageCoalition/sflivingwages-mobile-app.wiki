@@ -12,7 +12,7 @@ This site should be used as a "playground" to develop features, test new plugins
 
 ## Server Access
 
-Assuming the dev server is up-to-date, you can login (using your credentials from the live website) at [dev.livingwage-sf.org/wp-admin](dev.livingwage-sf.org/wp-admin)
+Assuming the dev server is up-to-date, you can login (using your credentials from the live website) at [https://dev.livingwage-sf.org/wp-admin](https://dev.livingwage-sf.org/wp-admin)
 
 Direct file (SFTP) access:  
 user: livingwagesf_dev  
