@@ -4,7 +4,7 @@
 
 In order to test features that interact with the website we have setup a development-only clone of livingwage-sf.org.
 
-The development server is located on a subdomain: [dev.livingwage-sf.org](dev.livingwage-sf.org)
+The development server is located on a subdomain: [https://dev.livingwage-sf.org](https://dev.livingwage-sf.org)
 
 This site should be used as a "playground" to develop features, test new plugins and configurations, implement PHP code, and so on.
 
