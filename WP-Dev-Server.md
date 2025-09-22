@@ -31,9 +31,9 @@ You an also use PHPMyAdmin to manage the MySQL database from the web: https://we
 
 ## Server Setup Instructions
 
-### How to setup and update the dev server to reflect changes made on the live site:
+### How to setup the dev server:
 
-Before starting: In order to create a new dev server you will need access to the DreamHost admin panel. To clone the site you will need the credentials for the Google account which holds the backup files, which Karl can provide.
+Before starting: In order to create a new dev server you will need access to the DreamHost admin panel. To clone the site you will need the credentials for the Google account which holds the backup files. You may also need access to any premium plugin accounts (i.e. Elementor) in order to connect the dev server and/or obtain the license key. Karl Kramer (Campaign Co-director) should be able to prove access to these various accounts.
 
 1. [Create the SFTP user](https://help.dreamhost.com/hc/en-us/articles/216385837-Creating-a-user-with-Shell-SSH-access) : livingwagesf_dev *(Done once)*
 
@@ -74,15 +74,19 @@ Before starting: In order to create a new dev server you will need access to the
     
     Now you can login at [https://dev.livingwage-sf.org/wp-admin](https://dev.livingwage-sf.org/wp-admin) and proceed to clone the live site.
 
+### How to clone the live site:
+
 7. Install and Activate the [UpdraftPlus](https://wordpress.org/plugins/updraftplus/) plugin on the dev site *(Done once)*
 
-8. Clone the live site to the dev server:
+8. Clone the live site to the dev server: *(As needed)*
 
     Go to UpdraftPlus > Settings, select Google Drive, then click the 'Sign in with Google' button.
 
     Ask Karl to provide the credentials for the account that contains the backup.
 
-8. Clone the live site to the dev server:
+    Once the connection has been established, locate the latest backup and click 'Restore'.
+
+8. Clone the live site to the dev server: *(As needed)*
 
     From the livingwage-sf.org admin panel select UpdraftPlus > Backup/Restore (https://www.livingwage-sf.org/wp-admin/options-general.php?page=updraftplus)
 
