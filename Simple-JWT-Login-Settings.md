@@ -105,4 +105,6 @@ Auth Codes
 
 ## Protect Endpoints
 
-- Protect endpoints enabled: `No`
+- Protect endpoints enabled: `Yes`
+- Action: `Apply only on Specific REST endpoints`
+- Protected endpoints: `POST` `Exact match` `/wp-json/wp/v2/violations`
