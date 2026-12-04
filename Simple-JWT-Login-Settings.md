@@ -1,4 +1,4 @@
-## Simple JWT Login Settings
+## Introduction
 
 As of plugin version 3.6.9 [(See the docs)](https://simplejwtlogin.com/docs/3.0.0)
 

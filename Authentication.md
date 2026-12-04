@@ -1,4 +1,4 @@
-# Authentication
+## Introduction
 
 The mobile app will allow users to authenticate using WordPress REST APIs
 

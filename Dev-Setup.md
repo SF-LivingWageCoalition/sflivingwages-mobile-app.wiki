@@ -1,4 +1,4 @@
-# Development Environment Setup
+## Development Environment Setup
 
 This project uses [Expo](https://expo.dev/) to handle translation of React's native device features. You can read more about Expo's [environment setup](https://docs.expo.dev/get-started/set-up-your-environment/) and [local app development](https://docs.expo.dev/guides/local-app-development/).
 
@@ -30,6 +30,7 @@ If you don't have Git installed, it's the first thing you need. It's the standar
 **Recommendation:** Download and install Git from the official website, [git-scm.com](https://git-scm.com/downloads).
 
 #### Install on Windows
+
 1.  Visit the [Git Downloads page](https://git-scm.com/downloads). The correct installer for Windows should be automatically suggested.
 2.  Run the downloaded `.exe` file.
 3.  For most users, simply clicking "Next" through the installer screens to accept the default settings is sufficient.
@@ -39,6 +40,7 @@ If you don't have Git installed, it's the first thing you need. It's the standar
     ```
 
 #### Install on macOS
+
 1.  Open your terminal and check if Git is already installed by running `git --version`.
 2.  If Git is not installed, macOS will often prompt you to install the Xcode Command Line Tools, which includes Git.
 3.  Alternatively, if you use [Homebrew](https://brew.sh), you can install or update Git with:
@@ -47,6 +49,7 @@ If you don't have Git installed, it's the first thing you need. It's the standar
     ```
 
 #### Install on Linux (Ubuntu/Debian)
+
 1.  Update your package list and install Git using `apt`:
     ```sh
     sudo apt-get update
@@ -62,12 +65,14 @@ _Note: After installing Git, you may need to restart your terminal or IDE._
 ### Step 3: Clone the repo to your local machine
 
 Open up a terminal and cd to the directory where you would like to save the repo, then type the universal Git command:
+
 ```
 git clone https://github.com/SF-LivingWageCoalition/sflivingwages-mobile-app.git
 ```
 
 Or one of the following methods:
 Using [GitHub CLI](https://cli.github.com/):
+
 ```
 gh repo clone SF-LivingWageCoalition/sflivingwages-mobile-app
 ```
@@ -117,8 +122,8 @@ Choose one or both options below:
 
 - Download from [Android Studio](https://developer.android.com/studio)
 - Follow setup instructions at:
-    - https://docs.expo.dev/workflow/android-studio-emulator/
-    - https://docs.expo.dev/get-started/set-up-your-environment/?platform=android&device=simulated
+  - https://docs.expo.dev/workflow/android-studio-emulator/
+  - https://docs.expo.dev/get-started/set-up-your-environment/?platform=android&device=simulated
 - Once you have it installed, open the app. On the homescreen window, click on the 3 vertical dots in the upper right (More Actions) and select Virtual Device Manager. Select your virtual device (or create a new one) and press the play button. This will start your virtual Android phone.
 
 **Apple Xcode** (Mac only)
@@ -136,6 +141,7 @@ Start the development server with:
 ```bash
 yarn start
 ```
+
 If the start is successful, you will see a menu of options. Select "a" to open up the Android simulator (simulator must already be running in the Android Studio app) or "i" for the iOS simulator (simulator must already be running in Xcode Simulator app).
 
 _Note: It may take some time for the emulator to load, install the Expo Go app, and bundle the app before it fully launches._
@@ -283,5 +289,4 @@ _Related Error Message: 'No apps connected. Sending "reload" to all React Native
 Manually reload using these methods:
 
 - In-app menu: Open the developer menu in your app (usually by shaking the device or using a keyboard shortcut like Ctrl+M on Android or Ctrl+Cmd+Z on iOS) and select "Reload JS" or "Refresh".
-    
 - Terminal: Try running adb reverse tcp:8081 tcp:8081 for Android or ensuring the correct development server URL is set in your app's settings if using a physical device.
